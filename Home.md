@@ -5,7 +5,7 @@ Welcome to HTBAC wiki.
 
 Activities:
 
-* [[BioSimSpace |Rutgers Activity]]
+* [[BioSimSpace | BioSimSpace Activity]]
 
 Resources:
 * [HTBAC readthedocs](https://htbac.readthedocs.io/en/latest/) 
